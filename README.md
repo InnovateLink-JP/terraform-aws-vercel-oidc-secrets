@@ -50,13 +50,13 @@ flowchart LR
 
 ```hcl
 module "oidc_provider" {
-  source = "github.com/InnovateLink-JP/terraform-aws-vercel-oidc-secrets//modules/oidc-provider?ref=v0.1.0"
+  source = "github.com/InnovateLink-JP/terraform-aws-vercel-oidc-secrets//modules/oidc-provider?ref=v1.0.0"
 
   vercel_team_slug = "your-vercel-team-slug"
 }
 
 module "app_secrets" {
-  source = "github.com/InnovateLink-JP/terraform-aws-vercel-oidc-secrets?ref=v0.1.0"
+  source = "github.com/InnovateLink-JP/terraform-aws-vercel-oidc-secrets?ref=v1.0.0"
 
   name_prefix         = "acme-shop"
   app_name            = "shop"
